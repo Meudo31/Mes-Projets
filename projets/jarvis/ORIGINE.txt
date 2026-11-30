@@ -1,0 +1,4 @@
+Projet : Jarvis
+Source : Meudo31/jarvis-esp32c3@claude/project-thread-grgzm7
+Package : com.meudo.jarvisota
+Mise à jour : relancer outils/importer_app.py avec --remplacer.

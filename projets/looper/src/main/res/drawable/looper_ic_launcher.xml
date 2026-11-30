@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône : une boucle verte avec un point rouge (enregistrement) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#1E1E24"
+        android:pathData="M24,2A22,22 0,1 1,23.99,2Z" />
+    <path
+        android:strokeColor="#3DDC84"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M24,10A14,14 0,1 1,23.99,10Z" />
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M24,18A6,6 0,1 1,23.99,18Z" />
+</vector>

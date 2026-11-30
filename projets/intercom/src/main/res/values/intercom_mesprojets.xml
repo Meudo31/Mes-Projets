@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intercom_projet_titre">Intercom moto</string>
+    <string name="intercom_projet_description">Intercom pilote/passager : musique, intercom, appels</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="looper_app_name">Looper Guitare</string>
+    <string name="looper_ota_title">Mise à jour du firmware</string>
+    <string name="looper_tap">FOOTSWITCH</string>
+    <string name="looper_rec">REC</string>
+    <string name="looper_play">PLAY</string>
+    <string name="looper_dub">DUB</string>
+    <string name="looper_stop">STOP</string>
+    <string name="looper_clear">EFFACER</string>
+    <string name="looper_section_mix">Mixage</string>
+    <string name="looper_section_sd">Carte micro SD</string>
+    <string name="looper_save">Sauver</string>
+    <string name="looper_load">Charger</string>
+    <string name="looper_delete">Supprimer</string>
+    <string name="looper_firmware">Mise à jour du firmware…</string>
+    <string name="looper_section_device">Pédale</string>
+    <string name="looper_section_firmware">Nouveau firmware</string>
+    <string name="looper_hint_key">Clé OTA</string>
+    <string name="looper_pick">Choisir le fichier firmware.bin</string>
+    <string name="looper_upload">Envoyer à la pédale</string>
+    <string name="looper_no_file">Aucun fichier choisi.</string>
+    <string name="looper_help">Gardez le téléphone près de la pédale et l\'app ouverte pendant l\'envoi (environ 1 minute). En cas d\'échec, l\'ancien firmware reste en place. Le son peut grésiller pendant la mise à jour.</string>
+</resources>

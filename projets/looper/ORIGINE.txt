@@ -1,0 +1,4 @@
+Projet : Pédale looper
+Source : Meudo31/ESP32-Looper-Guitare@main
+Package : fr.meudo.looper
+Mise à jour : relancer outils/importer_app.py avec --remplacer.

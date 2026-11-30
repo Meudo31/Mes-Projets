@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guirlande_projet_titre">Guirlande de Noël</string>
+    <string name="guirlande_projet_description">Animations de la guirlande de 160 LED NeoPixel</string>
+</resources>

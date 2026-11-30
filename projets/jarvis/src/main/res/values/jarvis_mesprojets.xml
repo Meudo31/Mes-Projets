@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_projet_titre">Jarvis</string>
+    <string name="jarvis_projet_description">Détecteur de mouvements et de couleurs (ESP32-C3 + APDS-9960)</string>
+</resources>

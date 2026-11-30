@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône : couronne rouge / vert avec étoile dorée -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#0B1A2E" android:pathData="M0,0h108v108h-108z" />
+    <path android:strokeColor="#D32F2F" android:strokeWidth="7"
+        android:pathData="M54,18a36,36 0,1 1,0 72a36,36 0,1 1,0 -72z" />
+    <path android:strokeColor="#43A047" android:strokeWidth="7"
+        android:pathData="M54,32a22,22 0,1 1,0 44a22,22 0,1 1,0 -44z" />
+    <path android:fillColor="#FFB300"
+        android:pathData="M54,44l2.9,6.1 6.6,0.8 -4.9,4.6 1.3,6.5 -5.9,-3.3 -5.9,3.3 1.3,-6.5 -4.9,-4.6 6.6,-0.8z" />
+</vector>

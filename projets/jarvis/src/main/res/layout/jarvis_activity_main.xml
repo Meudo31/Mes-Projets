@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Connexion Bluetooth -->
+        <Button
+            android:id="@+id/btnConnect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/jarvis_btn_connect" />
+
+        <TextView
+            android:id="@+id/connState"
+            style="@style/jarvis_Value"
+            android:textColor="#606060" />
+
+        <!-- Gestes -->
+        <LinearLayout
+            android:id="@+id/gestureCard"
+            style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_gesture" />
+
+            <TextView
+                android:id="@+id/gestureArrow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="·"
+                android:textColor="#1E3A5F"
+                android:textSize="80sp" />
+
+            <TextView
+                android:id="@+id/gestureLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textAppearance="@android:style/TextAppearance.Material.Title" />
+
+            <TextView
+                android:id="@+id/gestureCounts"
+                style="@style/jarvis_Value"
+                android:layout_marginTop="8dp"
+                android:fontFamily="monospace"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/handLabel"
+                style="@style/jarvis_Value"
+                android:layout_marginTop="10dp"
+                android:gravity="center" />
+
+            <com.meudo.jarvisota.HandView
+                android:id="@+id/handView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <TextView android:id="@+id/gestureHistory" style="@style/jarvis_Value" android:textColor="#606060" />
+
+            <TextView
+                style="@style/jarvis_Value"
+                android:layout_marginTop="6dp"
+                android:text="@string/jarvis_help_gesture"
+                android:textColor="#808080"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Son : micro et haut-parleur -->
+        <LinearLayout style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_audio" />
+
+            <TextView android:id="@+id/audioWarn" style="@style/jarvis_Value" android:textColor="#C62828" android:visibility="gone" />
+
+            <TextView android:id="@+id/micText" style="@style/jarvis_Value" android:textSize="18sp" />
+
+            <ProgressBar
+                android:id="@+id/micBar"
+                style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="14dp"
+                android:max="110" />
+
+            <com.meudo.jarvisota.GraphView android:id="@+id/micGraph" style="@style/jarvis_Graph" />
+
+            <TextView android:id="@+id/soundText" style="@style/jarvis_Value" android:layout_marginTop="6dp" />
+
+            <TextView android:id="@+id/volumeLabel" style="@style/jarvis_Value" android:layout_marginTop="10dp" />
+
+            <SeekBar
+                android:id="@+id/volume"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100" />
+
+            <CheckBox
+                android:id="@+id/cbGestureSounds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/jarvis_label_gesture_sounds" />
+
+            <CheckBox
+                android:id="@+id/cbEventSounds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/jarvis_label_event_sounds" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnBeep"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jarvis_btn_beep" />
+
+                <Button
+                    android:id="@+id/btnScale"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jarvis_btn_scale" />
+
+                <Button
+                    android:id="@+id/btnStop"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jarvis_btn_stop" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/jarvis_Value"
+                android:text="@string/jarvis_help_audio"
+                android:textColor="#808080"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Proximité -->
+        <LinearLayout style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_proximity" />
+
+            <TextView android:id="@+id/proxText" style="@style/jarvis_Value" android:textSize="18sp" />
+
+            <ProgressBar
+                android:id="@+id/proxBar"
+                style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="14dp"
+                android:max="255" />
+
+            <com.meudo.jarvisota.GraphView android:id="@+id/proxGraph" style="@style/jarvis_Graph" />
+        </LinearLayout>
+
+        <!-- Couleur -->
+        <LinearLayout style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_color" />
+
+            <TextView
+                android:id="@+id/swatch"
+                android:layout_width="match_parent"
+                android:layout_height="96dp"
+                android:background="@drawable/jarvis_swatch"
+                android:gravity="center"
+                android:textAppearance="@android:style/TextAppearance.Material.Headline"
+                android:textStyle="bold" />
+
+            <TextView android:id="@+id/colorText" style="@style/jarvis_Value" android:layout_marginTop="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCalibrate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jarvis_btn_calibrate" />
+
+                <Button
+                    android:id="@+id/btnResetWhite"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/jarvis_btn_reset_white" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/jarvis_Value"
+                android:text="@string/jarvis_help_calibrate"
+                android:textColor="#808080"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Lumière -->
+        <LinearLayout style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_light" />
+
+            <TextView android:id="@+id/lightText" style="@style/jarvis_Value" android:textSize="18sp" />
+
+            <TextView android:id="@+id/clearLabel" style="@style/jarvis_Value" android:layout_marginTop="6dp" />
+            <ProgressBar android:id="@+id/clearBar" style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="10dp" android:progressTint="@color/jarvis_grey" />
+            <TextView android:id="@+id/redLabel" style="@style/jarvis_Value" />
+            <ProgressBar android:id="@+id/redBar" style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="10dp" android:progressTint="@color/jarvis_red" />
+            <TextView android:id="@+id/greenLabel" style="@style/jarvis_Value" />
+            <ProgressBar android:id="@+id/greenBar" style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="10dp" android:progressTint="@color/jarvis_green" />
+            <TextView android:id="@+id/blueLabel" style="@style/jarvis_Value" />
+            <ProgressBar android:id="@+id/blueBar" style="@android:style/Widget.Material.ProgressBar.Horizontal"
+                android:layout_width="match_parent" android:layout_height="10dp" android:progressTint="@color/jarvis_blue" />
+
+            <com.meudo.jarvisota.GraphView android:id="@+id/rgbGraph" style="@style/jarvis_Graph" />
+        </LinearLayout>
+
+        <!-- Réglages -->
+        <LinearLayout style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_settings" />
+
+            <TextView style="@style/jarvis_Value" android:text="@string/jarvis_label_als_gain" />
+            <Spinner android:id="@+id/spAlsGain" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/jarvis_Value" android:text="@string/jarvis_label_prox_gain" />
+            <Spinner android:id="@+id/spProxGain" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/jarvis_Value" android:text="@string/jarvis_label_led" />
+            <Spinner android:id="@+id/spLed" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <TextView style="@style/jarvis_Value" android:text="@string/jarvis_label_rotation" />
+            <Spinner android:id="@+id/spRotation" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+            <CheckBox
+                android:id="@+id/cbGestures"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/jarvis_label_gestures" />
+
+            <Button
+                android:id="@+id/btnApply"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/jarvis_btn_apply" />
+        </LinearLayout>
+
+        <!-- Appareil -->
+        <LinearLayout style="@style/jarvis_Card">
+
+            <TextView style="@style/jarvis_CardTitle" android:text="@string/jarvis_card_device" />
+
+            <TextView android:id="@+id/deviceText" style="@style/jarvis_Value" />
+
+            <Button
+                android:id="@+id/btnOta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/jarvis_btn_ota" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

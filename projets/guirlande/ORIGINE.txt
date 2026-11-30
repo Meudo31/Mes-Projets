@@ -1,0 +1,4 @@
+Projet : Guirlande de Noël
+Source : Meudo31/ESP32-Anneaux-NeoPixels@main
+Package : fr.meudo.anneauxnoel
+Mise à jour : relancer outils/importer_app.py avec --remplacer.

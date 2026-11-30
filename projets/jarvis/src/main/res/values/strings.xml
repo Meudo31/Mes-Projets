@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jarvis_app_name">Jarvis Capteur</string>
+    <string name="jarvis_title_ota">Mise à jour du firmware</string>
+
+    <!-- Tableau de bord -->
+    <string name="jarvis_btn_connect">Se connecter en Bluetooth</string>
+    <string name="jarvis_btn_disconnect">Se déconnecter</string>
+    <string name="jarvis_card_gesture">Gestes</string>
+    <string name="jarvis_card_audio">Son (micro et haut-parleur)</string>
+    <string name="jarvis_label_gesture_sounds">Un son à chaque geste</string>
+    <string name="jarvis_label_event_sounds">Sons au démarrage et à la connexion</string>
+    <string name="jarvis_btn_beep">Bip</string>
+    <string name="jarvis_btn_scale">Gamme</string>
+    <string name="jarvis_btn_stop">Stop</string>
+    <string name="jarvis_help_audio">Niveau sonore approximatif en décibels (dB). Un « son » est compté quand le bruit dépasse nettement le bruit de fond (claquement de mains, voix forte, choc). Le micro est ignoré pendant que le haut-parleur joue. Sons des gestes : la hauteur indique la direction (haut aigu, bas grave), une note = passage, deux notes qui montent = arrivée, deux notes qui descendent = départ.</string>
+    <string name="jarvis_card_proximity">Proximité</string>
+    <string name="jarvis_card_color">Couleur</string>
+    <string name="jarvis_card_light">Lumière ambiante</string>
+    <string name="jarvis_card_settings">Réglages du capteur</string>
+    <string name="jarvis_card_device">Appareil</string>
+    <string name="jarvis_btn_calibrate">Calibrer le blanc</string>
+    <string name="jarvis_btn_reset_white">Réinitialiser</string>
+    <string name="jarvis_help_calibrate">Pour des couleurs justes : posez une feuille blanche à 2-3 cm du capteur, sous la lumière habituelle, puis « Calibrer le blanc ».</string>
+    <string name="jarvis_label_als_gain">Gain couleur / lumière</string>
+    <string name="jarvis_label_prox_gain">Gain proximité et gestes</string>
+    <string name="jarvis_label_led">Courant LED infrarouge</string>
+    <string name="jarvis_label_rotation">Orientation du capteur</string>
+    <string name="jarvis_label_gestures">Détection des gestes</string>
+    <string name="jarvis_btn_apply">Appliquer</string>
+    <string name="jarvis_btn_ota">Mettre à jour le firmware…</string>
+    <string name="jarvis_help_gesture">Passage : la main traverse au-dessus du capteur sans s\'arrêter (⊙ = descend et remonte aussitôt). Arrivée : la main vient d\'un côté (ou d\'en haut, ⊕) et s\'arrête au-dessus du capteur. Départ : depuis l\'arrêt, la main part vers un côté (ou remonte, ⊖). Restez immobile environ 0,3 s pour que l\'arrêt soit reconnu. Si les directions sont tournées, changez l\'orientation dans les réglages.</string>
+
+    <!-- Écran OTA -->
+    <string name="jarvis_section_device">Appareil</string>
+    <string name="jarvis_hint_key">Clé OTA (OTA_KEY du firmware)</string>
+    <string name="jarvis_section_firmware">Firmware</string>
+    <string name="jarvis_btn_pick">Choisir un fichier .bin</string>
+    <string name="jarvis_no_file">Aucun fichier sélectionné</string>
+    <string name="jarvis_btn_upload">Envoyer la mise à jour</string>
+    <string name="jarvis_help">La mise à jour passe par Bluetooth : gardez le téléphone à moins de quelques mètres de l\'ESP32 et l\'app ouverte (environ 1 minute). Fichier à envoyer : firmware.bin (pas bootloader, partitions ni .merged.bin). En cas d\'échec, l\'ancien firmware reste en place.</string>
+</resources>

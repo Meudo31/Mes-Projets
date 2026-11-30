@@ -1,0 +1,3 @@
+<resources>
+    <style name="maps_Theme.IndicateurMaps" parent="Theme.AppCompat.DayNight.DarkActionBar" />
+</resources>

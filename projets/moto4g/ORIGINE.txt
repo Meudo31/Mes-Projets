@@ -1,0 +1,4 @@
+Projet : Moto 4G
+Source : Meudo31/ESP32-S3-A7670E-4G@claude/project-thread-3z19ls
+Package : fr.meudo.motoesp32
+Mise à jour : relancer outils/importer_app.py avec --remplacer.

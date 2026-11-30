@@ -1,0 +1,4 @@
+Projet : Intercom moto
+Source : Meudo31/ESP32-Intercom-Moto@v2-appels
+Package : fr.meudo.intercom
+Mise à jour : relancer outils/importer_app.py avec --remplacer.

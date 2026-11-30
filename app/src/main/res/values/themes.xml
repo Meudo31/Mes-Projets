@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MesProjets" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/fond</item>
+        <item name="android:navigationBarColor">@color/fond</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+
+    <color name="fond">#101418</color>
+    <color name="carte">#1B2229</color>
+    <color name="carte_appui">#26303A</color>
+    <color name="texte">#ECEFF1</color>
+    <color name="texte_doux">#9AA7B2</color>
+    <color name="accent">#4FC3F7</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guirlande_app_name">Guirlande de Noël</string>
+    <string name="guirlande_not_connected">Non connecté à la guirlande.</string>
+    <string name="guirlande_section_anims">Animations</string>
+    <string name="guirlande_section_settings">Réglages</string>
+    <string name="guirlande_section_fw">Firmware</string>
+    <string name="guirlande_prev">◀ Précédente</string>
+    <string name="guirlande_next">Suivante ▶</string>
+    <string name="guirlande_power">Allumé</string>
+    <string name="guirlande_auto">Changer d\'animation toutes les 5 minutes</string>
+    <string name="guirlande_brightness_title">Luminosité</string>
+    <string name="guirlande_brightness">Luminosité : %1$d %%</string>
+    <string name="guirlande_next_in">Prochaine animation dans %1$s</string>
+    <string name="guirlande_auto_off">Changement automatique désactivé</string>
+    <string name="guirlande_off_title">%1$s (éteint)</string>
+    <string name="guirlande_fw_info">Version du firmware : %1$s</string>
+    <string name="guirlande_ota_button">Mettre à jour le firmware…</string>
+
+    <string name="guirlande_title_ota">Mise à jour du firmware</string>
+    <string name="guirlande_ota_title">Mise à jour du firmware</string>
+    <string name="guirlande_section_device">Guirlande</string>
+    <string name="guirlande_section_firmware">Nouveau firmware</string>
+    <string name="guirlande_hint_key">Clé OTA (OTA_KEY dans config.h)</string>
+    <string name="guirlande_pick_file">Choisir le fichier firmware.bin</string>
+    <string name="guirlande_no_file">Aucun fichier choisi.</string>
+    <string name="guirlande_upload">Envoyer à la guirlande</string>
+    <string name="guirlande_section_via">Envoi par</string>
+    <string name="guirlande_via_wifi">Wi-Fi (rapide, environ 15 s)</string>
+    <string name="guirlande_via_wifi_old">Wi-Fi (Android 10 et plus)</string>
+    <string name="guirlande_via_ble">Bluetooth (1 à 2 minutes)</string>
+    <string name="guirlande_ota_help">En Wi-Fi, la guirlande ouvre un petit réseau Wi-Fi temporaire et Android demande l\'autorisation de le rejoindre ; Internet n\'est pas coupé. Les LED s\'éteignent pendant l\'envoi. Si l\'envoi échoue, l\'ancien firmware reste en place.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="maps_projet_titre">Indicateur Maps</string>
+    <string name="maps_projet_description">Guidage Google Maps / Waze affiché sur l\'ESP32</string>
+</resources>

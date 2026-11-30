@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jarvis_page">#F2F5F8</color>
+    <color name="jarvis_red">#E53935</color>
+    <color name="jarvis_green">#43A047</color>
+    <color name="jarvis_blue">#1E88E5</color>
+    <color name="jarvis_grey">#757575</color>
+    <color name="jarvis_accent">#2E86DE</color>
+</resources>

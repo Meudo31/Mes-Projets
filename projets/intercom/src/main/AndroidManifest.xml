@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
+    <application>
+        <activity android:name=".MainActivity" android:exported="true" android:theme="@android:style/Theme.Material.Light.DarkActionBar" android:label="@string/intercom_projet_titre" android:icon="@drawable/intercom_ic_launcher">
+            <intent-filter>
+                <action android:name="fr.meudo.mesprojets.PROJET" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="fr.meudo.mesprojets.DESCRIPTION" android:resource="@string/intercom_projet_description" />
+        </activity>
+        <activity android:name=".OtaActivity" android:exported="false" android:label="@string/intercom_ota_title" android:parentActivityName=".MainActivity" android:theme="@android:style/Theme.Material.Light.DarkActionBar" />
+    </application>
+</manifest>

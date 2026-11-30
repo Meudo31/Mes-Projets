@@ -1,0 +1,4 @@
+Projet : Indicateur Maps
+Source : Meudo31/ESP32-Indicateur-MAPs@claude/project-thread-wwbyj6
+Package : fr.meudo.indicateurmaps
+Mise à jour : relancer outils/importer_app.py avec --remplacer.

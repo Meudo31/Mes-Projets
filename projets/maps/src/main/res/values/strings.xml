@@ -1,0 +1,4 @@
+<resources>
+    <string name="maps_app_name">Indicateur MAPs</string>
+    <string name="maps_accessibility_description">Lit uniquement l\'écran de Google Maps et de Waze pendant un guidage, pour récupérer les indications qui ne sont pas dans leur notification (flèches de voies, « puis », distance de Waze). Rien n\'est enregistré ni envoyé ailleurs qu\'à l\'indicateur.</string>
+</resources>
